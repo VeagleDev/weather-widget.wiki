@@ -1,4 +1,4 @@
-Welcome to the weather-widget wiki!
+Welcome to the WeathGet wiki!
 
 
 ***
