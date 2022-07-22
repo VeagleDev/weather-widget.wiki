@@ -14,9 +14,9 @@ Welcome to the WeathGet wiki!
 
 ***
 
-### How to contribute to the WeathGet project ?
+# How to contribute to the WeathGet project ?
 
-##### To contribute, there is lot of ways, you can : 
+To contribute, there is lot of ways, you can : 
 
 * Report *bugs* or *suggest* improvements on the [issue page](https://github.com/Mysterious-Developers/weather-widget/issues).
 * React with the **already existing** [issues](https://github.com/Mysterious-Developers/weather-widget/issues).
